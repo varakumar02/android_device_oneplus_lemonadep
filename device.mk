@@ -96,7 +96,7 @@ TARGET_DISABLE_EPPE := true
 AXION_CAMERA_REAR_INFO := 50,48,8,2
 AXION_CAMERA_FRONT_INFO := 16
 BYPASS_CHARGE_SUPPORTED ?= true
-AXION_MAINTAINER := Tony01
+AXION_MAINTAINER := T๏иy
 AXION_PROCESSOR := Qualcomm®_Snapdragon™_888
 # Google's setup wizard. On pico/core the Assistant opt-in step, which needs
 # the Google app, is removed by PixelSetupWizardResCommon (sm8350-common).
