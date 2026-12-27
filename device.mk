@@ -125,6 +125,10 @@ endif
 # inherit product configs
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Combined rear camera for the camera extension
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    ro.camera.logical_remap.id=5
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/oneplus/sm8350-common/common.mk)
 
